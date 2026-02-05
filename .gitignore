@@ -34,3 +34,9 @@ yarn-error.*
 
 # typescript
 *.tsbuildinfo
+
+# Markdown files
+*.md
+
+# Claude
+.claude/
